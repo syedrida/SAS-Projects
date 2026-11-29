@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_proj3_plot_reg",
+  "source_file": "Proj3_Rida_Syed.sas",
+  "source_blob_sha": "d5f9e1fd451de9149c86e9668caad156f333c9e8",
+  "source_commit": "b451096fac5cb68693411e68e60c7a377a718c2f",
+  "notes": "Project 3, Problem 1: PROC PLOT, PROC GPLOT and PROC REG on the measurements data (source lines before Problem 2), unmodified."
+}

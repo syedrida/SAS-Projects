@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-11-29T11:53:42.916280Z",
+  "_captured_run_id": "r_91076c4347bb465abbb0045a880dd929",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.MEASUREMENTS has 10 observations and 6 variables.",
+    "NOTE: PROC PRINT completed: 10 observations printed, 6 variables",
+    "NOTE: PROC PLOT produced 1 plot(s) from 10 observations."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

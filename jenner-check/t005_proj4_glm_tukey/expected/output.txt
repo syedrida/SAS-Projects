@@ -1,0 +1,88 @@
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information       
+
+                                         Class       Levels  Values           
+                                         --------  --------  -----------------
+                                         Type             3  Control TrtA TrtB
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                                   The GLM Procedure
+                                               Dependent Variable: Volume                        
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   2     30350.25059  15175.12529     10.82    0.0004
+                       Error                  27     37865.57976   1402.42888                    
+                       Corrected Total        29     68215.83035                                 
+
+                                       R-Square  Coeff Var  Root MSE  Volume Mean
+                                       --------  ---------  --------  -----------
+                                       0.444915   47.65031  37.44902     78.59133
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Type             2  30350.25059  15175.12529     10.82    0.0004
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Type             2  30350.25059  15175.12529     10.82    0.0004
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     2
+
+                                                   The GLM Procedure
+                                                Class Level Information       
+
+                                         Class       Levels  Values           
+                                         --------  --------  -----------------
+                                         Type             3  Control TrtA TrtB
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                                   The GLM Procedure
+                                               Dependent Variable: Volume                        
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   2     30350.25059  15175.12529     10.82    0.0004
+                       Error                  27     37865.57976   1402.42888                    
+                       Corrected Total        29     68215.83035                                 
+
+                                       R-Square  Coeff Var  Root MSE  Volume Mean
+                                       --------  ---------  --------  -----------
+                                       0.444915   47.65031  37.44902     78.59133
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Type             2  30350.25059  15175.12529     10.82    0.0004
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Type             2  30350.25059  15175.12529     10.82    0.0004
+
+                                             Least Squares Means      
+                                       Adjustment for Multiple Comparisons: Tukey
+
+                                                      Volume    LSMEAN
+                                       Type           LSMEAN    Number
+                                       --------  -----------  --------
+                                       Control    95.9520000         1
+                                       TrtA      105.8480000         2
+                                       TrtB       33.9740000         3
+
+                                          Least Squares Means for effect Type  
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j) 
+                                      
+                                               Dependent Variable: Volume      
+
+                                         i/j              1         2         3
+                                         --------  --------  --------  --------
+                                         1                     0.8261    0.0027
+                                         2           0.8261              0.0006
+                                         3           0.0027    0.0006          
+

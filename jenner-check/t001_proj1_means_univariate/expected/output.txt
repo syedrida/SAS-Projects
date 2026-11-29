@@ -1,0 +1,1683 @@
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     1
+
+                                 Obs    x1      x2        x3       x4       x5      y
+
+                                   1    30    66.125    46.75    23.25    40.00    134
+                                   2    31    65.875    42.00    21.25    36.75    135
+                                   3    26    62.500    45.50    16.75    29.50    124
+                                   4    34    62.625    42.50    15.50    38.75    130
+                                   5    27    65.250    41.00    18.25    39.00    151
+                                   6    21    74.000    43.75    17.75    37.00    280
+                                   7    24    71.750    43.50    16.50    28.00    175
+                                   8    32    60.000    43.25    16.25    32.50    120
+                                   9    40    69.500    44.75    20.00    39.75    190
+                                  10    38    70.250    37.50    17.00    32.75    195
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     2
+
+                                                  The MEANS Procedure
+
+                     Variable     N            Mean         Std Dev         Minimum         Maximum
+                     ------------------------------------------------------------------------------
+                     x1          10      30.3000000       6.0194130      21.0000000      40.0000000
+                     x2          10      66.7875000       4.4895906      60.0000000      74.0000000
+                     x3          10      43.0500000       2.5760650      37.5000000      46.7500000
+                     x4          10      18.2500000       2.4888641      15.5000000      23.2500000
+                     x5          10      35.4000000       4.3925442      28.0000000      40.0000000
+                     y           10     163.4000000      49.2300721     120.0000000     280.0000000
+                     ------------------------------------------------------------------------------
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     3
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : x1
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           10      30.3000000       6.0194130      21.0000000      40.0000000
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     4
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : x2
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           10      66.7875000       4.4895906      60.0000000      74.0000000
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     5
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : x3
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           10      43.0500000       2.5760650      37.5000000      46.7500000
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     6
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : x4
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           10      18.2500000       2.4888641      15.5000000      23.2500000
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     7
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : x5
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           10      35.4000000       4.3925442      28.0000000      40.0000000
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     8
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : y
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           10     163.4000000      49.2300721     120.0000000     280.0000000
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     9
+
+                          Obs      y       x1      x2      x3      x4      x5      x6      x7
+
+                            1    165.8    88.7    31.8    28.1    18.7    40.3    38.9    6.7
+                            2    169.8    90.0    32.4    29.1    18.3    43.3    42.7    6.4
+                            3    170.7    87.7    33.6    29.5    20.7    43.7    41.1    7.2
+                            4    170.9    87.1    31.0    28.2    18.6    43.7    40.6    6.7
+                            5    157.5    81.3    32.1    27.3    17.5    38.1    39.6    6.6
+                            6    165.9    88.2    31.8    29.0    18.6    42.0    40.6    6.5
+                            7    158.7    86.1    30.6    27.8    18.4    40.0    37.0    5.9
+                            8    166.0    88.7    30.2    26.9    17.5    41.6    39.0    5.9
+                            9    158.7    83.7    31.1    27.1    18.1    38.9    37.5    6.1
+                           10    161.5    81.2    32.3    27.8    19.1    42.8    40.1    6.2
+                           11    167.3    88.6    34.8    27.3    18.3    43.1    41.8    7.3
+                           12    167.4    83.2    34.3    30.1    19.2    43.4    42.2    6.8
+                           13    159.2    81.5    31.0    27.3    17.5    39.8    39.6    4.9
+                           14    170.0    87.9    34.2    30.9    19.4    43.1    43.7    6.3
+                           15    166.3    88.3    30.6    28.8    18.3    41.8    41.0    5.9
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026    10
+
+                                                  The MEANS Procedure
+
+                     Variable     N            Mean         Std Dev         Minimum         Maximum
+                     ------------------------------------------------------------------------------
+                     y           15     165.0466667       4.7209059     157.5000000     170.9000000
+                     x1          15      86.1466667       3.0865762      81.2000000      90.0000000
+                     x2          15      32.1200000       1.4789958      30.2000000      34.8000000
+                     x3          15      28.3466667       1.1873540      26.9000000      30.9000000
+                     x4          15      18.5466667       0.8373996      17.5000000      20.7000000
+                     x5          15      41.7066667       1.8506627      38.1000000      43.7000000
+                     x6          15      40.3600000       1.8484743      37.0000000      43.7000000
+                     x7          15       6.3600000       0.5949790       4.9000000       7.3000000
+                     ------------------------------------------------------------------------------
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026    11
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : y
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           15     165.0466667       4.7209059     157.5000000     170.9000000
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026    12
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : x1
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           15      86.1466667       3.0865762      81.2000000      90.0000000
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026    13
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : x2
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           15      32.1200000       1.4789958      30.2000000      34.8000000
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026    14
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : x3
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           15      28.3466667       1.1873540      26.9000000      30.9000000
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026    15
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : x4
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           15      18.5466667       0.8373996      17.5000000      20.7000000
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026    16
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : x5
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           15      41.7066667       1.8506627      38.1000000      43.7000000
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026    17
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : x6
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           15      40.3600000       1.8484743      37.0000000      43.7000000
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026    18
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : x7
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           15       6.3600000       0.5949790       4.9000000       7.3000000
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026    19
+
+                        Obs    ID         Sex    Age    TRT    Glucose1    Glucose2    Glucose3
+
+                          1    BHK104N     M      19     N        160         162         174
+                          2    DGK110P     M      18     N        154         151         158
+                          3    BEL114N     M      18     N        150         147         157
+                          4    CFK118Q     M      19     N        143         157         140
+                          5    CHL126N     M      21     N        166         157         142
+                          6    BEL129P     M      21     N        155         154         138
+                          7    BHI134N     M      24     Y        162         119         116
+                          8    BFL139Q     M      24     Y        127         101          98
+                          9    CGI145N     M      24     Y        151         112          99
+                         10    AGJ150Q     M      18     Y        121         114         128
+                         11    AFL153Q     M      21     Y        142         121         108
+                         12    DHK154N     M      19     Y        162         130         116
+                         13    BEK158Q     F      22     N        138         139         142
+                         14    BFK161N     F      21     N        141         171         143
+                         15    AFK164Q     F      19     N        153         140         154
+                         16    DGL168Q     F      18     N        124         144         177
+                         17    AEL169Q     F      24     N        160         134         157
+                         18    DEJ175P     F      24     N        139         151         164
+                         19    CEI179P     F      18     Y        161         133         108
+                         20    CEK181Q     F      23     Y        158          97          82
+                         21    AEJ185N     F      18     Y        150         123         109
+                         22    CHL188P     F      20     Y        135         123         107
+                         23    CFK194Q     F      21     Y        141         110          92
+                         24    BFK196Q     F      22     Y        146         135          95
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026    20
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Glucose1
+
+                                                        Moments
+
+                            N                          24    Sum Weights                 24
+                            Mean               147.458333    Sum Observations          3539
+                            Std Deviation      12.6008253    Variance            158.780797
+                            Skewness           -0.5473963    Kurtosis            -0.4800927
+                            Uncorrected SS         525507    Corrected SS        3651.95833
+                            Coeff Variation    8.54534632    Std Error Mean      2.57213268
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     147.4583     Std Deviation           12.60083
+                                 Median   150.0000     Variance               158.78080
+                                 Mode     141.0000     Range                   45.00000
+                                                       Interquartile Range     19.00000
+
+     Note: The mode displayed is the smallest of 4 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  57.32921    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max         166
+                                                99%              166
+                                                95%              162
+                                                90%              162
+                                                75% Q3           159
+                                                50% Median       150
+                                                25% Q1           140
+                                                10%              127
+                                                5%               124
+                                                1%               121
+                                                0% Min           121
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              121        10       160        17
+                                              124        16       161        19
+                                              127         8       162         7
+                                              135        22       162        12
+                                              138        13       166         5
+
+
+
+
+      Fitted Normal Distribution for Glucose1
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        147.4583
+Std Dev     Sigma     12.60083
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.12159352   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.05403836   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.39995746   Pr > A-Sq     >0.250
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0    121.00000    118.14443
+     5.0    124.00000    126.73182
+    10.0    127.00000    131.30973
+    25.0    140.00000    138.95921
+    50.0    150.00000    147.45833
+    75.0    159.00000    155.95746
+    90.0    162.00000    163.60694
+    95.0    162.00000    168.18485
+    99.0    166.00000    176.77224
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Glucose2
+
+                                                        Moments
+
+                            N                          24    Sum Weights                 24
+                            Mean                  134.375    Sum Observations          3225
+                            Std Deviation       19.877478    Variance             395.11413
+                            Skewness           -0.1164462    Kurtosis            -0.7831125
+                            Uncorrected SS         442447    Corrected SS          9087.625
+                            Coeff Variation    14.7925417    Std Error Mean       4.0574732
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     134.3750     Std Deviation           19.87748
+                                 Median   134.5000     Variance               395.11413
+                                 Mode     123.0000     Range                   74.00000
+                                                       Interquartile Range     31.00000
+
+     Note: The mode displayed is the smallest of 3 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   33.1179    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       171.0
+                                                99%            171.0
+                                                95%            162.0
+                                                90%            157.0
+                                                75% Q3         151.0
+                                                50% Median     134.5
+                                                25% Q1         120.0
+                                                10%            110.0
+                                                5%             101.0
+                                                1%              97.0
+                                                0% Min          97.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               97        20       154         6
+                                              101         8       157         4
+                                              110        23       157         5
+                                              112         9       162         1
+                                              114        10       171        14
+
+
+
+
+      Fitted Normal Distribution for Glucose2
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu         134.375
+Std Dev     Sigma     19.87748
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.09142562   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.02604867   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.17431456   Pr > A-Sq     >0.250
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     97.00000     88.13307
+     5.0    101.00000    101.67946
+    10.0    110.00000    108.90099
+    25.0    120.00000    120.96784
+    50.0    134.50000    134.37500
+    75.0    151.00000    147.78216
+    90.0    157.00000    159.84901
+    95.0    162.00000    167.07054
+    99.0    171.00000    180.61693
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Glucose3
+
+                                                        Moments
+
+                            N                          24    Sum Weights                 24
+                            Mean               129.333333    Sum Observations          3104
+                            Std Deviation      27.9917172    Variance            783.536232
+                            Skewness           0.05957859    Kurtosis             -1.230557
+                            Uncorrected SS         419472    Corrected SS        18021.3333
+                            Coeff Variation    21.6430803    Std Error Mean      5.71378535
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     129.3333     Std Deviation           27.99172
+                                 Median   133.0000     Variance               783.53623
+                                 Mode     108.0000     Range                   95.00000
+                                                       Interquartile Range     48.00000
+
+     Note: The mode displayed is the smallest of 4 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  22.63532    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       177.0
+                                                99%            177.0
+                                                95%            174.0
+                                                90%            164.0
+                                                75% Q3         155.5
+                                                50% Median     133.0
+                                                25% Q1         107.5
+                                                10%             95.0
+                                                5%              92.0
+                                                1%              82.0
+                                                0% Min          82.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               82        20       157        17
+                                               92        23       158         2
+                                               95        24       164        18
+                                               98         8       174         1
+                                               99         9       177        16
+
+
+
+
+      Fitted Normal Distribution for Glucose3
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        129.3333
+Std Dev     Sigma     27.99172
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.14141418   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.08921711   Pr > W-Sq      0.150
+Anderson-Darling    A-Sq     0.4995126   Pr > A-Sq      0.198
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     82.00000     64.21486
+     5.0     92.00000     83.29106
+    10.0     95.00000     93.46050
+    25.0    107.50000    110.45321
+    50.0    133.00000    129.33333
+    75.0    155.50000    148.21346
+    90.0    164.00000    165.20616
+    95.0    174.00000    175.37561
+    99.0    177.00000    194.45181
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026    21
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Glucose1
+
+                                                        Moments
+
+                            N                          12    Sum Weights                 12
+                            Mean               146.333333    Sum Observations          1756
+                            Std Deviation      13.7135191    Variance            188.060606
+                            Skewness           -0.5325212    Kurtosis            -0.6686132
+                            Uncorrected SS         259030    Corrected SS        2068.66667
+                            Coeff Variation    9.37142535    Std Error Mean      3.95875197
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     146.3333     Std Deviation           13.71352
+                                 Median   148.0000     Variance               188.06061
+                                 Mode     162.0000     Range                   41.00000
+                                                       Interquartile Range     21.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  36.96451    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       162.0
+                                                99%            162.0
+                                                95%            162.0
+                                                90%            162.0
+                                                75% Q3         159.5
+                                                50% Median     148.0
+                                                25% Q1         138.0
+                                                10%            127.0
+                                                5%             121.0
+                                                1%             121.0
+                                                0% Min         121.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              121         4       151         3
+                                              127         2       158         8
+                                              135        10       161         7
+                                              141        11       162         1
+                                              142         5       162         6
+
+
+
+
+      Fitted Normal Distribution for Glucose1
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        146.3333
+Std Dev     Sigma     13.71352
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.13587699   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.03798201   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.29738044   Pr > A-Sq     >0.250
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0    121.00000    114.43092
+     5.0    121.00000    123.77660
+    10.0    127.00000    128.75875
+    25.0    138.00000    137.08371
+    50.0    148.00000    146.33333
+    75.0    159.50000    155.58296
+    90.0    162.00000    163.90792
+    95.0    162.00000    168.89006
+    99.0    162.00000    178.23575
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Glucose2
+
+                                                        Moments
+
+                            N                          12    Sum Weights                 12
+                            Mean               118.166667    Sum Observations          1418
+                            Std Deviation       11.922731    Variance            142.151515
+                            Skewness           -0.3510489    Kurtosis            -0.5769279
+                            Uncorrected SS         169124    Corrected SS        1563.66667
+                            Coeff Variation    10.0897583    Std Error Mean      3.44179598
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     118.1667     Std Deviation           11.92273
+                                 Median   120.0000     Variance               142.15152
+                                 Mode     123.0000     Range                   38.00000
+                                                       Interquartile Range     15.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  34.33285    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       135.0
+                                                99%            135.0
+                                                95%            135.0
+                                                90%            133.0
+                                                75% Q3         126.5
+                                                50% Median     120.0
+                                                25% Q1         111.0
+                                                10%            101.0
+                                                5%              97.0
+                                                1%              97.0
+                                                0% Min          97.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               97         8       123         9
+                                              101         2       123        10
+                                              110        11       130         6
+                                              112         3       133         7
+                                              114         4       135        12
+
+
+
+
+      Fitted Normal Distribution for Glucose2
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        118.1667
+Std Dev     Sigma     11.92273
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.11119452   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.02641195   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.19556694   Pr > A-Sq     >0.250
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     97.00000     90.43025
+     5.0     97.00000     98.55552
+    10.0    101.00000    102.88707
+    25.0    111.00000    110.12491
+    50.0    120.00000    118.16667
+    75.0    126.50000    126.20843
+    90.0    133.00000    133.44626
+    95.0    135.00000    137.77781
+    99.0    135.00000    145.90309
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Glucose3
+
+                                                        Moments
+
+                            N                          12    Sum Weights                 12
+                            Mean               104.833333    Sum Observations          1258
+                            Std Deviation      12.4011241    Variance            153.787879
+                            Skewness           -0.0069849    Kurtosis            0.17273104
+                            Uncorrected SS         133572    Corrected SS        1691.66667
+                            Coeff Variation    11.8293712    Std Error Mean      3.57989617
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     104.8333     Std Deviation           12.40112
+                                 Median   107.5000     Variance               153.78788
+                                 Mode     108.0000     Range                   46.00000
+                                                       Interquartile Range     16.00000
+
+     Note: The mode displayed is the smallest of 2 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   29.2839    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       128.0
+                                                99%            128.0
+                                                95%            128.0
+                                                90%            116.0
+                                                75% Q3         112.5
+                                                50% Median     107.5
+                                                25% Q1          96.5
+                                                10%             92.0
+                                                5%              82.0
+                                                1%              82.0
+                                                0% Min          82.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               82         8       108         7
+                                               92        11       109         9
+                                               95        12       116         1
+                                               98         2       116         6
+                                               99         3       128         4
+
+
+
+
+      Fitted Normal Distribution for Glucose3
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        104.8333
+Std Dev     Sigma     12.40112
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.15268168   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.03731448   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.21364679   Pr > A-Sq     >0.250
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     82.00000     75.98400
+     5.0     82.00000     84.43530
+    10.0     92.00000     88.94065
+    25.0     96.50000     96.46890
+    50.0    107.50000    104.83333
+    75.0    112.50000    113.19776
+    90.0    116.00000    120.72601
+    95.0    128.00000    125.23137
+    99.0    128.00000    133.68266
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026    22
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Glucose1
+
+                                                        Moments
+
+                            N                          12    Sum Weights                 12
+                            Mean               148.583333    Sum Observations          1783
+                            Std Deviation      11.8816768    Variance            141.174242
+                            Skewness           -0.5697815    Kurtosis            0.07340106
+                            Uncorrected SS         266477    Corrected SS        1552.91667
+                            Coeff Variation    7.99664167    Std Error Mean      3.42994464
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     148.5833     Std Deviation           11.88168
+                                 Median   151.5000     Variance               141.17424
+                                 Mode     160.0000     Range                   42.00000
+                                                       Interquartile Range     17.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  43.31946    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       166.0
+                                                99%            166.0
+                                                95%            166.0
+                                                90%            160.0
+                                                75% Q3         157.5
+                                                50% Median     151.5
+                                                25% Q1         140.0
+                                                10%            138.0
+                                                5%             124.0
+                                                1%             124.0
+                                                0% Min         124.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              124        10       154         2
+                                              138         7       155         6
+                                              139        12       160         1
+                                              141         8       160        11
+                                              143         4       166         5
+
+
+
+
+      Fitted Normal Distribution for Glucose1
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        148.5833
+Std Dev     Sigma     11.88168
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.14494964   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.04080225   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.26148007   Pr > A-Sq     >0.250
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0    124.00000    120.94242
+     5.0    124.00000    129.03971
+    10.0    138.00000    133.35635
+    25.0    140.00000    140.56926
+    50.0    151.50000    148.58333
+    75.0    157.50000    156.59740
+    90.0    160.00000    163.81031
+    95.0    166.00000    168.12695
+    99.0    166.00000    176.22425
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Glucose2
+
+                                                        Moments
+
+                            N                          12    Sum Weights                 12
+                            Mean               150.583333    Sum Observations          1807
+                            Std Deviation      10.5266617    Variance            110.810606
+                            Skewness           0.27453689    Kurtosis            -0.1514734
+                            Uncorrected SS         273323    Corrected SS        1218.91667
+                            Coeff Variation    6.99058883    Std Error Mean      3.03878548
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     150.5833     Std Deviation           10.52666
+                                 Median   151.0000     Variance               110.81061
+                                 Mode     151.0000     Range                   37.00000
+                                                       Interquartile Range     15.00000
+
+     Note: The mode displayed is the smallest of 2 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  49.55379    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max         171
+                                                99%              171
+                                                95%              171
+                                                90%              162
+                                                75% Q3           157
+                                                50% Median       151
+                                                25% Q1           142
+                                                10%              139
+                                                5%               134
+                                                1%               134
+                                                0% Min           134
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              134        11       154         6
+                                              139         7       157         4
+                                              140         9       157         5
+                                              144        10       162         1
+                                              147         3       171         8
+
+
+
+
+      Fitted Normal Distribution for Glucose2
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        150.5833
+Std Dev     Sigma     10.52666
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D        0.1044089   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.01941506   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq     0.1429585   Pr > A-Sq     >0.250
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0    134.00000    126.09466
+     5.0    134.00000    133.26852
+    10.0    139.00000    137.09287
+    25.0    142.00000    143.48321
+    50.0    151.00000    150.58333
+    75.0    157.00000    157.68346
+    90.0    162.00000    164.07379
+    95.0    171.00000    167.89815
+    99.0    171.00000    175.07201
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Glucose3
+
+                                                        Moments
+
+                            N                          12    Sum Weights                 12
+                            Mean               153.833333    Sum Observations          1846
+                            Std Deviation      13.2241744    Variance            174.878788
+                            Skewness           0.50095975    Kurtosis            -0.8538326
+                            Uncorrected SS         285900    Corrected SS        1923.66667
+                            Coeff Variation    8.59642971    Std Error Mean      3.81749032
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     153.8333     Std Deviation           13.22417
+                                 Median   155.5000     Variance               174.87879
+                                 Mode     142.0000     Range                   39.00000
+                                                       Interquartile Range     19.00000
+
+     Note: The mode displayed is the smallest of 2 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  40.29698    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       177.0
+                                                99%            177.0
+                                                95%            177.0
+                                                90%            174.0
+                                                75% Q3         161.0
+                                                50% Median     155.5
+                                                25% Q1         142.0
+                                                10%            140.0
+                                                5%             138.0
+                                                1%             138.0
+                                                0% Min         138.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              138         6       157        11
+                                              140         4       158         2
+                                              142         7       164        12
+                                              142         5       174         1
+                                              143         8       177        10
+
+
+
+
+      Fitted Normal Distribution for Glucose3
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        153.8333
+Std Dev     Sigma     13.22417
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.21033244   Pr > D         0.146
+Cramer-von Mises    W-Sq    0.07019323   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.46548958   Pr > A-Sq      0.215
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0    138.00000    123.06930
+     5.0    138.00000    132.08150
+    10.0    140.00000    136.88587
+    25.0    142.00000    144.91376
+    50.0    155.50000    153.83333
+    75.0    161.00000    162.75290
+    90.0    174.00000    170.78079
+    95.0    177.00000    175.58516
+    99.0    177.00000    184.59736
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026    23
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Glucose1
+
+                                                        Moments
+
+                            N                          12    Sum Weights                 12
+                            Mean               149.416667    Sum Observations          1793
+                            Std Deviation      14.0289203    Variance            196.810606
+                            Skewness           -0.9829502    Kurtosis            0.23426943
+                            Uncorrected SS         270069    Corrected SS        2164.91667
+                            Coeff Variation    9.38912683    Std Error Mean      4.04980047
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     149.4167     Std Deviation           14.02892
+                                 Median   152.5000     Variance               196.81061
+                                 Mode     162.0000     Range                   45.00000
+                                                       Interquartile Range     18.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  36.89482    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       166.0
+                                                99%            166.0
+                                                95%            166.0
+                                                90%            162.0
+                                                75% Q3         161.0
+                                                50% Median     152.5
+                                                25% Q1         142.5
+                                                10%            127.0
+                                                5%             121.0
+                                                1%             121.0
+                                                0% Min         121.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              121        10       155         6
+                                              127         8       160         1
+                                              142        11       162         7
+                                              143         4       162        12
+                                              150         3       166         5
+
+
+
+
+      Fitted Normal Distribution for Glucose1
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        149.4167
+Std Dev     Sigma     14.02892
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.18325022   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.07175343   Pr > W-Sq      0.246
+Anderson-Darling    A-Sq    0.47121093   Pr > A-Sq      0.208
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0    121.00000    116.78052
+     5.0    121.00000    126.34115
+    10.0    127.00000    131.43788
+    25.0    142.50000    139.95430
+    50.0    152.50000    149.41667
+    75.0    161.00000    158.87903
+    90.0    162.00000    167.39545
+    95.0    166.00000    172.49219
+    99.0    166.00000    182.05282
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Glucose2
+
+                                                        Moments
+
+                            N                          12    Sum Weights                 12
+                            Mean               135.416667    Sum Observations          1625
+                            Std Deviation      21.4453145    Variance            459.901515
+                            Skewness            -0.225195    Kurtosis            -1.6787843
+                            Uncorrected SS         225111    Corrected SS        5058.91667
+                            Coeff Variation      15.83654    Std Error Mean      6.19072906
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     135.4167     Std Deviation           21.44531
+                                 Median   138.5000     Variance               459.90152
+                                 Mode     157.0000     Range                   61.00000
+                                                       Interquartile Range     39.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  21.87411    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       162.0
+                                                99%            162.0
+                                                95%            162.0
+                                                90%            157.0
+                                                75% Q3         155.5
+                                                50% Median     138.5
+                                                25% Q1         116.5
+                                                10%            112.0
+                                                5%             101.0
+                                                1%             101.0
+                                                0% Min         101.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              101         8       151         2
+                                              112         9       154         6
+                                              114        10       157         4
+                                              119         7       157         5
+                                              121        11       162         1
+
+
+
+
+      Fitted Normal Distribution for Glucose2
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        135.4167
+Std Dev     Sigma     21.44531
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.20544752   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.09786372   Pr > W-Sq      0.108
+Anderson-Darling    A-Sq    0.56240936   Pr > A-Sq      0.118
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0    101.00000     85.52740
+     5.0    101.00000    100.14226
+    10.0    112.00000    107.93339
+    25.0    116.50000    120.95202
+    50.0    138.50000    135.41667
+    75.0    155.50000    149.88131
+    90.0    157.00000    162.89994
+    95.0    162.00000    170.69107
+    99.0    162.00000    185.30593
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Glucose3
+
+                                                        Moments
+
+                            N                          12    Sum Weights                 12
+                            Mean               131.166667    Sum Observations          1574
+                            Std Deviation      24.5054107    Variance            600.515152
+                            Skewness           0.20917759    Kurtosis            -0.9630015
+                            Uncorrected SS         213062    Corrected SS        6605.66667
+                            Coeff Variation    18.6826511    Std Error Mean      7.07410272
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     131.1667     Std Deviation           24.50541
+                                 Median   133.0000     Variance               600.51515
+                                 Mode     116.0000     Range                   76.00000
+                                                       Interquartile Range     37.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  18.54181    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       174.0
+                                                99%            174.0
+                                                95%            174.0
+                                                90%            158.0
+                                                75% Q3         149.5
+                                                50% Median     133.0
+                                                25% Q1         112.0
+                                                10%             99.0
+                                                5%              98.0
+                                                1%              98.0
+                                                0% Min          98.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               98         8       140         4
+                                               99         9       142         5
+                                              108        11       157         3
+                                              116        12       158         2
+                                              116         7       174         1
+
+
+
+
+      Fitted Normal Distribution for Glucose3
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        131.1667
+Std Dev     Sigma     24.50541
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.14867915   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.03375992   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.23140785   Pr > A-Sq     >0.250
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     98.00000     74.15856
+     5.0     98.00000     90.85885
+    10.0     99.00000     99.76172
+    25.0    112.00000    114.63802
+    50.0    133.00000    131.16667
+    75.0    149.50000    147.69531
+    90.0    158.00000    162.57161
+    95.0    174.00000    171.47448
+    99.0    174.00000    188.17478
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026    24
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Glucose1
+
+                                                        Moments
+
+                            N                          12    Sum Weights                 12
+                            Mean                    145.5    Sum Observations          1746
+                            Std Deviation      11.2613579    Variance            126.818182
+                            Skewness           -0.2089933    Kurtosis            -0.4913217
+                            Uncorrected SS         255438    Corrected SS              1395
+                            Coeff Variation    7.73976488    Std Error Mean      3.25087401
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     145.5000     Std Deviation           11.26136
+                                 Median   143.5000     Variance               126.81818
+                                 Mode     141.0000     Range                   37.00000
+                                                       Interquartile Range     17.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  44.75719    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       161.0
+                                                99%            161.0
+                                                95%            161.0
+                                                90%            160.0
+                                                75% Q3         155.5
+                                                50% Median     143.5
+                                                25% Q1         138.5
+                                                10%            135.0
+                                                5%             124.0
+                                                1%             124.0
+                                                0% Min         124.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              124         4       150         9
+                                              135        10       153         3
+                                              138         1       158         8
+                                              139         6       160         5
+                                              141        11       161         7
+
+
+
+
+      Fitted Normal Distribution for Glucose1
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu           145.5
+Std Dev     Sigma     11.26136
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.15527316   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.03668123   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq     0.2538063   Pr > A-Sq     >0.250
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0    124.00000    119.30216
+     5.0    124.00000    126.97671
+    10.0    135.00000    131.06799
+    25.0    138.50000    137.90433
+    50.0    143.50000    145.50000
+    75.0    155.50000    153.09567
+    90.0    160.00000    159.93201
+    95.0    161.00000    164.02329
+    99.0    161.00000    171.69784
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Glucose2
+
+                                                        Moments
+
+                            N                          12    Sum Weights                 12
+                            Mean               133.333333    Sum Observations          1600
+                            Std Deviation      19.0756071    Variance            363.878788
+                            Skewness           -0.0349393    Kurtosis            0.95098034
+                            Uncorrected SS         217336    Corrected SS        4002.66667
+                            Coeff Variation    14.3067054    Std Error Mean      5.50665346
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     133.3333     Std Deviation           19.07561
+                                 Median   134.5000     Variance               363.87879
+                                 Mode     123.0000     Range                   74.00000
+                                                       Interquartile Range     19.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  24.21313    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       171.0
+                                                99%            171.0
+                                                95%            171.0
+                                                90%            151.0
+                                                75% Q3         142.0
+                                                50% Median     134.5
+                                                25% Q1         123.0
+                                                10%            110.0
+                                                5%              97.0
+                                                1%              97.0
+                                                0% Min          97.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               97         8       139         1
+                                              110        11       140         3
+                                              123        10       144         4
+                                              123         9       151         6
+                                              133         7       171         2
+
+
+
+
+      Fitted Normal Distribution for Glucose2
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        133.3333
+Std Dev     Sigma     19.07561
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.15969577   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.04633055   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.26815647   Pr > A-Sq     >0.250
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     97.00000     88.95684
+     5.0     97.00000    101.95675
+    10.0    110.00000    108.88696
+    25.0    123.00000    120.46703
+    50.0    134.50000    133.33333
+    75.0    142.00000    146.19963
+    90.0    151.00000    157.77971
+    95.0    171.00000    164.70991
+    99.0    171.00000    177.70983
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Glucose3
+
+                                                        Moments
+
+                            N                          12    Sum Weights                 12
+                            Mean                    127.5    Sum Observations          1530
+                            Std Deviation      32.1006938    Variance            1030.45455
+                            Skewness           0.08358348    Kurtosis            -1.5759611
+                            Uncorrected SS         206410    Corrected SS             11335
+                            Coeff Variation    25.1770148    Std Error Mean      9.26667212
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     127.5000     Std Deviation           32.10069
+                                 Median   125.5000     Variance                    1030
+                                 Mode           .      Range                   95.00000
+                                                       Interquartile Range     54.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  13.75898    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       177.0
+                                                99%            177.0
+                                                95%            177.0
+                                                90%            164.0
+                                                75% Q3         155.5
+                                                50% Median     125.5
+                                                25% Q1         101.0
+                                                10%             92.0
+                                                5%              82.0
+                                                1%              82.0
+                                                0% Min          82.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               82         8       143         2
+                                               92        11       154         3
+                                               95        12       157         5
+                                              107        10       164         6
+                                              108         7       177         4
+
+
+
+
+      Fitted Normal Distribution for Glucose3
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu           127.5
+Std Dev     Sigma     32.10069
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.21779768   Pr > D         0.115
+Cramer-von Mises    W-Sq    0.08380629   Pr > W-Sq      0.172
+Anderson-Darling    A-Sq    0.45135025   Pr > A-Sq      0.232
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     82.00000     52.82262
+     5.0     82.00000     74.69906
+    10.0     92.00000     86.36131
+    25.0    101.00000    105.84841
+    50.0    125.50000    127.50000
+    75.0    155.50000    149.15159
+    90.0    164.00000    168.63869
+    95.0    177.00000    180.30094
+    99.0    177.00000    202.17738
+

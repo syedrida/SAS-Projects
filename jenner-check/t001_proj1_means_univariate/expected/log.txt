@@ -1,0 +1,445 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          *SAS Project 1
+4          *Name: Rida Syed
+5          *Date: 02/06/2023;
+6
+7
+8          *Problem 1;
+9          data measurements;
+10         input x1 x2 x3 x4 x5 y ;
+11         datalines;
+22         ;
+23         run;
+NOTE: DATA WORK.MEASUREMENTS
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: The data set WORK.MEASUREMENTS has 10 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+24
+25         *above^
+26         data measurements= establishes the name of the datset
+27         input gives us the name of the var within the dataste
+28         DATALINES is a special file reference that tells SAS there will be instream data
+29         following the conclusion of the DATA Step;
+30
+31         *The statement below will print our measurements data to the output window;
+32         proc print data= measurements; *the proc statements allows SAS to perform a specific processing function;
+33         run;
+NOTE: PROC PRINT data=WORK.MEASUREMENTS
+
+NOTE: PROC PRINT completed: 10 observations printed, 6 variables
+34         quit;
+35         *To find the mean values of all variables, we can use the following proc means statement;
+36         proc means data= measurements; *this procedure statement will give us the number of obs, mean, stdev, min and max values of all variables;
+37         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+38         quit;
+39
+40         *RESULTS OF PROC MEANS STATEMENT:
+41         *Var Mean
+42          x1  30.3000000
+43          x2  66.7875000
+44          x3  43.0500000
+45          x4  18.2500000
+46          x5  35.4000000
+47          y   163.4000000;
+48
+49         *Another way to do this is by using the proc means statement and
+50         specifying the variable being ivestigated.
+51         This statement gives us the separate mean values of each var
+52         based on the var being specified in the proc statement,
+53         unlike the statement above that gives us the mean value of all
+54         variables together;
+55
+56         proc means data= measurements;
+57         var x1;
+58         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+59         quit;
+60
+61         *^The mean value for x1 is 30.3000000;
+62
+63         proc means data= measurements;
+64         var x2;
+65         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+66         quit;
+67         *^The mean value for x2 is 66.7875000;
+68
+69         proc means data= measurements;
+70         var x3;
+71         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+72         quit;
+73         *^The mean value for x3 is 43.0500000;
+74
+75         proc means data= measurements;
+76         var x4;
+77         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+78         quit;
+79
+80         *^The mean value for x4 is 18.2500000;
+81
+82         proc means data= measurements;
+83         var x5;
+84         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+85         quit;
+86
+87         *^The mean value for x5 is 35.4000000;
+88         proc means data= measurements;
+89         var y;
+90         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+91         quit;
+92
+93         *^The mean value for y is 163.4000000;
+94
+95         *Problem 2;
+96
+97         data policedata;
+98         input y x1 x2 x3 x4 x5 x6 x7;
+99         datalines;
+115        ;
+116        run;
+NOTE: DATA WORK.POLICEDATA
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: The data set WORK.POLICEDATA has 15 observations and 8 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+117
+118        *The statement below will print the policedata to the output window;
+119        proc print data=policedata;
+120        run;
+NOTE: PROC PRINT data=WORK.POLICEDATA
+
+NOTE: PROC PRINT completed: 15 observations printed, 8 variables
+121        quit;
+122
+123        *To find the mean value of all variables, we can use the following proc means statement
+124        This will give us the mean values of all variables together;
+125        proc means data= policedata;
+126        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+127        quit;
+128        *RESULTS OF PROC MEANS STATEMENT:
+129        VAR MEAN
+130        y   165.0466667
+131        x1  86.1466667
+132        x2  32.1200000
+133        x3  28.3466667
+134        x4  18.5466667
+135        x5  41.7066667
+136        x6  40.3600000
+137        x7  6.3600000
+138         ;
+139
+140        *We can also find the individual means by using the proc means statement
+141        and specifying the individual var we want to investigate;
+142
+143        proc means data= policedata;
+144        var y;
+145        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+146        quit;
+147
+148        *^The mean value for y is 165.0466667;
+149
+150        proc means data= policedata;
+151        var x1;
+152        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+153        quit;
+154        *^The mean value for x1 is 86.1466667;
+155
+156        proc means data= policedata;
+157        var x2;
+158        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+159        quit;
+160
+161        *^The mean value for x2 is 32.1200000;
+162
+163
+164        proc means data= policedata;
+165        var x3;
+166        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+167        quit;
+168
+169        *^The mean value for x3 is 28.3466667;
+170
+171
+172        proc means data= policedata;
+173        var x4;
+174        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+175        quit;
+176
+177        *^The mean value for x4 is 18.54666677;
+178
+179        proc means data= policedata;
+180        var x5;
+181        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+182        quit;
+183
+184        *^The mean value for x5 is 41.7066667;
+185
+186        proc means data= policedata;
+187        var x6;
+188        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+189        quit;
+190
+191        *^The mean value for x6 is 40.3600000;
+192
+193        proc means data= policedata;
+194        var x7;
+195        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+196        *^The mean value for x7 is 6.3600000;
+197
+198
+199        *Problem 3;
+200        data glucose;
+201        input ID $ Sex $ Age TRT $ Glucose1 Glucose2 Glucose3;
+202        datalines;
+227        ;
+228        run;
+NOTE: DATA WORK.GLUCOSE
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: The data set WORK.GLUCOSE has 24 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+229        proc print data= glucose;
+230        run;
+NOTE: PROC PRINT data=WORK.GLUCOSE
+
+NOTE: PROC PRINT completed: 24 observations printed, 7 variables
+231        quit;
+232
+233        *PROMPT: Create two subsets of the data one for Treatment and one for not;
+234
+235
+236        *Subset1 w/ var treatment=Y:
+237        *This will create a subset of the dataset where  var TRT=Y;
+238
+239        data glucosetreatment; *This will create a new dataset with the name glucosetreatment
+240        which is a subset of the original dataset;
+241        set glucose; *This tells SAS to create a subset from our original glucose data;
+242        where TRT="Y"; *This will allow SAS to keep the var treatment= Y;
+243        run;
+NOTE: DATA WORK.GLUCOSETREATMENT
+
+
+NOTE: There were 12 observations read from the data set WORK.GLUCOSE.
+      WHERE TRT='Y';
+NOTE: The data set WORK.GLUCOSETREATMENT has 12 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+244        quit;
+245
+246        *Subset2 w/ var treatment=N;
+247        *This will create a subset of the dataset where var trt=N;
+248
+249        data glucosenotreatment; *This will create a new dataset with the name glucosenotreatment;
+250        set glucose;
+251        where TRT= "N"; *This tells SAS to keep the var treatment= N;
+252        run;
+NOTE: DATA WORK.GLUCOSENOTREATMENT
+
+
+NOTE: There were 12 observations read from the data set WORK.GLUCOSE.
+      WHERE TRT='N';
+NOTE: The data set WORK.GLUCOSENOTREATMENT has 12 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+253        quit;
+254
+255        *PROMPT: Create two subsets of the data one for Male and one for Female;
+256
+257        *This will create a data set which only includes the sex male;
+258        data glucoseM;*name of the new dataset;
+259        set glucose;
+260        where sex = "M"; *This is a logic statement which specifies which sex type we want in the new dataset;
+261        run;
+NOTE: DATA WORK.GLUCOSEM
+
+
+NOTE: There were 12 observations read from the data set WORK.GLUCOSE.
+      WHERE sex='M';
+NOTE: The data set WORK.GLUCOSEM has 12 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+262
+263        *This will create a data set which only includes the sex female;
+264        data glucoseF; *name of the new dataset;
+265        set glucose;
+266        where sex = "F"; *This is a logic statement which specifies the sex type we are investigating;
+267        run;
+NOTE: DATA WORK.GLUCOSEF
+
+
+NOTE: There were 12 observations read from the data set WORK.GLUCOSE.
+      WHERE sex='F';
+NOTE: The data set WORK.GLUCOSEF has 12 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+268
+269        *PROMPT: Find basic summaries of each glucose variable for each of the five datasets;
+270
+271
+272        *Below gives us a basic summary of glucose var from our first dataset=Glucose;
+273
+274        proc univariate data= Glucose;
+275        var Glucose1 Glucose2 Glucose3; *This specifies the var we want a basic summary of;
+276        histogram/normal; *This puts a normal curve over the histogram, also does a test for normality;
+277        run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose1.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose2.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose3.svg
+278        quit;
+279
+280        *Basic Summary for Dataset= Glucose:
+281
+282        Glucose 1= Data is normal based on the tests of normality, no unusual
+283        features, centered at 147.458333, with a standard deviation of 12.60083.
+284
+285        Glucose 2= Data is normal based on the tests of normality, no unusual
+286        features, centered at 134.3750, with a standard deviation of 19.87748.
+287
+288        Glucose 3= Data is normal based on the tests of normality, no unusual
+289        features, centered at 129.3333, with a standard deviation of 27.99172.
+290
+291
+292        *Below gives us a basic summary of glucose var from our second datase=Glucosetreatment;
+293
+294        proc univariate data= Glucosetreatment;
+295        var Glucose1 Glucose2 Glucose3; *This specifies the var we want a basic summary of;
+296        histogram/normal; *This puts a normal curve over the histogram, also does a test for normality;
+297        run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose11.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose21.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose31.svg
+298        quit;
+299
+300
+301        *Basic Summary for Dataset= Glucosetreatment:
+302
+303        Glucose 1= Data is normal based on the tests of normality, no unusual
+304        features, centered at 146.333333, with a standard deviation of 13.71352.
+305
+306        Glucose 2= Data is normal based on the tests of normality, no unusual
+307        features, centered at 118.166667, with a standard deviation of 11.922731.
+308
+309        Glucose 3= Data is normal based on the tests of normality, no unusual
+310        features, centered at 104.833333, with a standard deviation of 12.4011241.
+311
+312        *Below gives us a basic summary of glucose var from our third dataset=Glucosenotreatment;
+313
+314        proc univariate data= Glucosenotreatment;
+315        var Glucose1 Glucose2 Glucose3; *This specifies the var we want a basic summary of;
+316        histogram/normal; *This puts a normal curve over the histogram, also does a test for normality;
+317        run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose12.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose22.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose32.svg
+318        quit;
+319
+320
+321        *Basic Summary for Dataset= Glucosenotreatment:
+322
+323        Glucose 1= Data is normal based on the tests of normality, no unusual
+324        features, centered at 148.583333, with a standard deviation of 11.8816768.
+325
+326        Glucose 2= Data is normal based on the tests of normality, no unusual
+327        features, centered at 150.583333, with a standard deviation of 10.5266617.
+328
+329        Glucose 3= Data is normal based on the tests of normality, no unusual
+330        features, centered at 153.833333, with a standard deviation of 13.2241744;
+331
+332        *Below gives us a basic summary of glucose var from our fourth dataset=GlucoseM;
+333
+334        proc univariate data= GlucoseM;
+335        var Glucose1 Glucose2 Glucose3; *This specifies the var we want a basic summary of;
+336        histogram/normal; *This puts a normal curve over the histogram, also does a test for normality;
+337        run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose13.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose23.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose33.svg
+338        quit;
+339
+340
+341        *Basic Summary for Dataset= GlucoseM:
+342
+343        Glucose 1= Data is normal based on the tests of normality, no unusual
+344        features, centered at 149.4167, with a standard deviation of 14.02892.
+345
+346        Glucose 2= Data is normal based on the tests of normality, no unusual
+347        features, centered at 135.4167, with a standard deviation of 21.44531.
+348
+349        Glucose 3= Data is normal based on the tests of normality, no unusual
+350        features, centered at 131.1667, with a standard deviation of 24.50541;
+351
+352
+353        *Below gives us a basic summary of glucose var from our fifth dataset=GlucoseF;
+354
+355        proc univariate data= GlucoseF;
+356        var Glucose1 Glucose2 Glucose3; *This specifies the var we want a basic summary of;
+357        histogram/normal; *This puts a normal curve over the histogram, also does a test for normality;
+358        run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose14.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose24.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose34.svg
+359        quit;
+360
+361
+362        *Basic Summary for Dataset= GlucoseF:
+363
+364        Glucose 1= Data is normal based on the tests of normality, no unusual
+365        features, centered at 145.5, with a standard deviation of 11.26136.
+366
+367        Glucose 2= Data is normal based on the tests of normality, no unusual
+368        features, centered at 133.333333, with a standard deviation of 19.0756071.
+369
+370        Glucose 3= Data is normal based on the tests of normality, no unusual
+371        features, centered at 127.5, with a standard deviation of 32.1006938;
+372

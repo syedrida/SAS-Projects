@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_proj5_sql_counts",
+  "source_file": "Proj5_Rida_Syed.sas",
+  "source_blob_sha": "f49a9e75e771977e5ba9d493a9a07440cab84308",
+  "source_commit": "b451096fac5cb68693411e68e60c7a377a718c2f",
+  "notes": "Project 5 in full, preceded by a small stand-in WORK.BALTCRIME data step (the original crime extract is not in the repo); the author's DATA steps and PROC SQL are unmodified."
+}

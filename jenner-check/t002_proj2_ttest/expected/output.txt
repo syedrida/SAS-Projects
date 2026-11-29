@@ -1,0 +1,221 @@
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     1
+
+                        Obs    ID         Sex    Age    TRT    Glucose1    Glucose2    Glucose3
+
+                          1    BHK104N     M      19     N        160         162         174
+                          2    DGK110P     M      18     N        154         151         158
+                          3    BEL114N     M      18     N        150         147         157
+                          4    CFK118Q     M      19     N        143         157         140
+                          5    CHL126N     M      21     N        166         157         142
+                          6    BEL129P     M      21     N        155         154         138
+                          7    BHI134N     M      24     Y        162         119         116
+                          8    BFL139Q     M      24     Y        127         101          98
+                          9    CGI145N     M      24     Y        151         112          99
+                         10    AGJ150Q     M      18     Y        121         114         128
+                         11    AFL153Q     M      21     Y        142         121         108
+                         12    DHK154N     M      19     Y        162         130         116
+                         13    BEK158Q     F      22     N        138         139         142
+                         14    BFK161N     F      21     N        141         171         143
+                         15    AFK164Q     F      19     N        153         140         154
+                         16    DGL168Q     F      18     N        124         144         177
+                         17    AEL169Q     F      24     N        160         134         157
+                         18    DEJ175P     F      24     N        139         151         164
+                         19    CEI179P     F      18     Y        161         133         108
+                         20    CEK181Q     F      23     Y        158          97          82
+                         21    AEJ185N     F      18     Y        150         123         109
+                         22    CHL188P     F      20     Y        135         123         107
+                         23    CFK194Q     F      21     Y        141         110          92
+                         24    BFK196Q     F      22     Y        146         135          95
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     2
+
+                                                  The TTEST Procedure
+                                                  Variable:  Glucose1
+
+                 TRT         Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 N                                12     148.6   11.8817    3.4299     124.0     166.0
+                 Y                                12     146.3   13.7135    3.9588     121.0     162.0
+                 Diff (1-2)  Pooled                     2.2500   12.8303    5.2380                    
+                 Diff (1-2)  Satterthwaite              2.2500              5.2380                    
+
+                                                         95% CL Mean                  95% CL Std Dev
+                 TRT         Method             Mean     Lower     Upper   Std Dev     Lower     Upper
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 N                             148.6     141.0     156.1   11.8817    8.4169   20.1736
+                 Y                             146.3     137.6     155.0   13.7135    9.7146   23.2839
+                 Diff (1-2)  Pooled           2.2500   -8.6129   13.1129   12.8303    9.9229   18.1594
+                 Diff (1-2)  Satterthwaite    2.2500   -8.6257   13.1257                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            22      0.43    0.6717
+                                 Satterthwaite  Unequal      21.563      0.43    0.6718
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        11        11      1.33    0.6426
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     3
+
+                                                  The TTEST Procedure
+                                                  Variable:  Glucose2
+
+                 TRT         Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 N                                12     150.6   10.5267    3.0388     134.0     171.0
+                 Y                                12     118.2   11.9227    3.4418   97.0000     135.0
+                 Diff (1-2)  Pooled                    32.4167   11.2464    4.5913                    
+                 Diff (1-2)  Satterthwaite             32.4167              4.5913                    
+
+                                                         95% CL Mean                  95% CL Std Dev
+                 TRT         Method             Mean     Lower     Upper   Std Dev     Lower     Upper
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 N                             150.6     143.9     157.3   10.5267    7.4570   17.8730
+                 Y                             118.2     110.6     125.7   11.9227    8.4460   20.2433
+                 Diff (1-2)  Pooled          32.4167   22.8949   41.9385   11.2464    8.6979   15.9176
+                 Diff (1-2)  Satterthwaite   32.4167   22.8864   41.9470                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            22      7.06    <.0001
+                                 Satterthwaite  Unequal      21.667      7.06    <.0001
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        11        11      1.28    0.6868
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     4
+
+                                                  The TTEST Procedure
+                                                  Variable:  Glucose3
+
+                 TRT         Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 N                                12     153.8   13.2242    3.8175     138.0     177.0
+                 Y                                12     104.8   12.4011    3.5799   82.0000     128.0
+                 Diff (1-2)  Pooled                    49.0000   12.8193    5.2334                    
+                 Diff (1-2)  Satterthwaite             49.0000              5.2334                    
+
+                                                         95% CL Mean                  95% CL Std Dev
+                 TRT         Method             Mean     Lower     Upper   Std Dev     Lower     Upper
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 N                             153.8     145.4     162.2   13.2242    9.3679   22.4530
+                 Y                             104.8   96.9540     112.7   12.4011    8.7849   21.0556
+                 Diff (1-2)  Pooled          49.0000   38.1465   59.8535   12.8193    9.9143   18.1438
+                 Diff (1-2)  Satterthwaite   49.0000   38.1439   59.8561                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            22      9.36    <.0001
+                                 Satterthwaite  Unequal       21.91      9.36    <.0001
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        11        11      1.14    0.8350
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     5
+
+                                                  The TTEST Procedure
+                                                  Variable:  Glucose1
+
+                 Sex         Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 F                                12     145.5   11.2614    3.2509     124.0     161.0
+                 M                                12     149.4   14.0289    4.0498     121.0     166.0
+                 Diff (1-2)  Pooled                    -3.9167   12.7206    5.1932                    
+                 Diff (1-2)  Satterthwaite             -3.9167              5.1932                    
+
+                                                         95% CL Mean                  95% CL Std Dev
+                 Sex         Method             Mean     Lower     Upper   Std Dev     Lower     Upper
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 F                             145.5     138.3     152.7   11.2614    7.9775   19.1204
+                 M                             149.4     140.5     158.3   14.0289    9.9380   23.8194
+                 Diff (1-2)  Pooled          -3.9167  -14.6867    6.8533   12.7206    9.8381   18.0042
+                 Diff (1-2)  Satterthwaite   -3.9167  -14.7159    6.8826                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            22     -0.75    0.4587
+                                 Satterthwaite  Unequal      21.017     -0.75    0.4591
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        11        11      1.55    0.4779
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     6
+
+                                                  The TTEST Procedure
+                                                  Variable:  Glucose2
+
+                 Sex         Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 F                                12     133.3   19.0756    5.5067   97.0000     171.0
+                 M                                12     135.4   21.4453    6.1907     101.0     162.0
+                 Diff (1-2)  Pooled                    -2.0833   20.2951    8.2854                    
+                 Diff (1-2)  Satterthwaite             -2.0833              8.2854                    
+
+                                                         95% CL Mean                  95% CL Std Dev
+                 Sex         Method             Mean     Lower     Upper   Std Dev     Lower     Upper
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 F                             133.3     121.2     145.5   19.0756   13.5131   32.3881
+                 M                             135.4     121.8     149.0   21.4453   15.1918   36.4115
+                 Diff (1-2)  Pooled          -2.0833  -19.2663   15.0996   20.2951   15.6961   28.7247
+                 Diff (1-2)  Satterthwaite   -2.0833  -19.2798   15.1131                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            22     -0.25    0.8038
+                                 Satterthwaite  Unequal      21.705     -0.25    0.8038
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        11        11      1.26    0.7045
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     7
+
+                                                  The TTEST Procedure
+                                                  Variable:  Glucose3
+
+                 Sex         Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 F                                12     127.5   32.1007    9.2667   82.0000     177.0
+                 M                                12     131.2   24.5054    7.0741   98.0000     174.0
+                 Diff (1-2)  Pooled                    -3.6667   28.5567   11.6582                    
+                 Diff (1-2)  Satterthwaite             -3.6667             11.6582                    
+
+                                                         95% CL Mean                  95% CL Std Dev
+                 Sex         Method             Mean     Lower     Upper   Std Dev     Lower     Upper
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 F                             127.5     107.1     147.9   32.1007   22.7400   54.5031
+                 M                             131.2     115.6     146.7   24.5054   17.3595   41.6072
+                 Diff (1-2)  Pooled          -3.6667  -27.8443   20.5110   28.5567   22.0856   40.4178
+                 Diff (1-2)  Satterthwaite   -3.6667  -27.9421   20.6088                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            22     -0.31    0.7561
+                                 Satterthwaite  Unequal      20.571     -0.31    0.7563
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        11        11      1.72    0.3842
+
