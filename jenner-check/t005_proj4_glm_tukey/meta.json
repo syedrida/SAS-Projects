@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_proj4_glm_tukey",
+  "source_file": "Proj4_Rida_Syed.sas",
+  "source_blob_sha": "f4e1240c737e27a9815d21a626faaca4d2b52c05",
+  "source_commit": "b451096fac5cb68693411e68e60c7a377a718c2f",
+  "notes": "Project 4, 2.1-3: infarction data, the stacking data steps, PROC GLM and LSMEANS/Tukey. Source unmodified apart from omitting the one PROC PRINT that names a dataset not defined in the file."
+}

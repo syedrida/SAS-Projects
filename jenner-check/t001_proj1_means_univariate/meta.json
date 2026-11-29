@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_proj1_means_univariate",
+  "source_file": "Proj1_Rida_Syed.sas",
+  "source_blob_sha": "06132932c77b1f37076d4949d2b6258f9d8e7c85",
+  "source_commit": "b451096fac5cb68693411e68e60c7a377a718c2f",
+  "notes": "Project 1 in full: PROC PRINT, PROC MEANS and PROC UNIVARIATE with HISTOGRAM/NORMAL on the inline datalines. Byte-identical to the source file."
+}

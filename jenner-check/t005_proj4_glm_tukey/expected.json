@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-11-29T11:53:46.174037Z",
+  "_captured_run_id": "r_f059130f17a8495a80356ec2f153db00",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.INFARCTION1 has 10 observations and 3 variables.",
+    "NOTE: There were 10 observations read from the data set WORK.INFARCTION1.",
+    "NOTE: The data set WORK.INFARCTION11 has 10 observations and 2 variables.",
+    "NOTE: The data set WORK.INFARCTION12 has 10 observations and 2 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

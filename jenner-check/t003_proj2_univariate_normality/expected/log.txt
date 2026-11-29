@@ -1,0 +1,190 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          *SAS Project 2
+4          *Name: Rida Syed
+5          *Date: 02/14/2023;
+6
+7          *Problem 1;
+8
+9          data glucose;
+10         input ID $ Sex $ Age TRT $ Glucose1 Glucose2 Glucose3;
+11         datalines;
+36         ;
+37         run;
+NOTE: DATA WORK.GLUCOSE
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: The data set WORK.GLUCOSE has 24 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+38         proc print data= glucose;
+39         run;
+NOTE: PROC PRINT data=WORK.GLUCOSE
+
+NOTE: PROC PRINT completed: 24 observations printed, 7 variables
+40         quit;
+41
+42         *Problem3:
+43         Does it appear the assumptions for the tests are met?
+44         Test the assumptions and put the results in the comments.
+45
+46
+47         *For class = TRT
+48         var = glucose1, glucose2, glucose3
+49
+50         *The assumption is that the treatment and no treatment is normally distributed for all glucose readings;
+51
+52
+53         *Glucose1-->
+54
+55         *Now I want to obtain a QQ plot as a visual for normality
+56         We broke this down by treatment where glucose1 is a quantitative variable;
+57
+58         proc univariate data=glucose;
+59         class TRT;
+60         var glucose1;
+61         histogram glucose1 /normal;
+62         ppplot glucose1/normal; *This ppplot provides us the qqplot;
+63         run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_ppplot_glucose1_n.svg
+NOTE: ODS plot written: ./ods_output/univariate_ppplot_glucose1_y.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose1.svg
+64         quit;
+65
+66         *Results=
+67         For the glucose1 reading, the test for normality concludes that patients with treatment
+68         are  normally distributed with p-values greater than 0.1.
+69
+70         For the glucose1 reading, the test for normality concludes that patients without treatment are normally distributed,
+71         with pvalues greater than 0.1.
+72
+73
+74         Glucose 2-->;
+75
+76
+77         proc univariate data=glucose;
+78         class TRT;
+79         var glucose2;
+80         histogram glucose2 /normal;
+81         ppplot glucose2/normal; *This ppplot provides us the qqplot;
+82         run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_ppplot_glucose2_n.svg
+NOTE: ODS plot written: ./ods_output/univariate_ppplot_glucose2_y.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose2.svg
+83         quit;
+84
+85
+86
+87         *Results=
+88         For the glucose2 reading, the test for normality concludes that patients with treatment
+89         are normally distributed with p-values greater than 0.1.
+90
+91         For the glucose2 reading, the test for normality concludes that patients without treatment
+92         are normally distributed, with pvalues greater than 0.1.
+93
+94
+95         Glucose 3-->;
+96
+97
+98         proc univariate data=glucose;
+99         class TRT;
+100        var glucose3;
+101        histogram glucose3 /normal;
+102        ppplot glucose3/normal; *This ppplot provides us the qqplot;
+103        run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_ppplot_glucose3_n.svg
+NOTE: ODS plot written: ./ods_output/univariate_ppplot_glucose3_y.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose3.svg
+104        quit;
+105
+106
+107
+108        *Results=
+109        For the glucose3 reading, the test for normality concludes that patients with treatment
+110        are normally distributed with p-values greater than 0.1.
+111
+112        For the glucose3 reading, the test for normality concludes that patients without treatment
+113        are normally distributed, with pvalues greater than 0.1.
+114
+115        Therefore, the results support the assumption that patients with treatment and wihout treatment are normally distributed
+116        for all glucose readings;
+117
+118
+119        ******************************************************************************************
+120        *For class=sex
+121        var= glucose1, glucose2, glucose3
+122        The assumption is that gender M and F is normally distributed for all glucose readings ;
+123
+124        *For glucose 1 reading;
+125
+126        proc univariate data=glucose;
+127        class sex;
+128        var glucose1;
+129        histogram glucose1 /normal;
+130        ppplot glucose1/normal; *This ppplot provides us the qqplot;
+131        run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_ppplot_glucose1_f.svg
+NOTE: ODS plot written: ./ods_output/univariate_ppplot_glucose1_m.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose11.svg
+132        quit;
+133
+134        *Results=
+135        For the glucose1 reading, the test for normality concludes that the gender male is
+136        normally distributed with p-values greater than 0.1.
+137
+138        For the glucose1 reading, the test for normality concludes that the gender female is
+139        normally distributed with p-values greater than 0.1.
+140
+141
+142        *For glucose 2 reading;
+143
+144
+145        proc univariate data=glucose;
+146        class sex;
+147        var glucose2;
+148        histogram glucose2 /normal;
+149        ppplot glucose2/normal; *This ppplot provides us the qqplot;
+150        run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_ppplot_glucose2_f.svg
+NOTE: ODS plot written: ./ods_output/univariate_ppplot_glucose2_m.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose21.svg
+151        quit;
+152        *Results=
+153        For the glucose2 reading, the test for normality concludes that the gender male is
+154        normally distributed with p-values greater than 0.1.
+155
+156        For the glucose2 reading, the test for normality concludes that the gender female is
+157        normally distributed with p-values greater than 0.1.
+158
+159
+160        *For glucose 3 reading;
+161
+162        proc univariate data=glucose;
+163        class sex;
+164        var glucose3;
+165        histogram glucose3 /normal;
+166        ppplot glucose3/normal; *This ppplot provides us the qqplot;
+167        run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_ppplot_glucose3_f.svg
+NOTE: ODS plot written: ./ods_output/univariate_ppplot_glucose3_m.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_glucose31.svg
+168        quit;
+169
+170        *Results=
+171        For the glucose3 reading, the test for normality concludes that the gender male is
+172        normally distributed with p-values greater than 0.1.
+173
+174        For the glucose3 reading, the test for normality concludes that the gender female is
+175        normally distributed with p-values greater than 0.1.
+176
+177        Therefore, the results support the assumption that  gender M and F is normally distributed
+178        for all glucose readings;

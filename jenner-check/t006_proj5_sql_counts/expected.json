@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-11-29T11:53:40.734148Z",
+  "_captured_run_id": "r_0d1e065e79b9407db202361fb1d49d3a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.BALTCRIME has 70 observations and 6 variables.",
+    "NOTE: There were 70 observations read from the data set WORK.BALTCRIME.",
+    "NOTE: The data set WORK.BALTCRIMED has 70 observations and 7 variables.",
+    "NOTE: Table WORK.CRIMEYEARS created."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

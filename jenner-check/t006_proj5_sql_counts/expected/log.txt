@@ -1,0 +1,637 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Stand-in rows for the Baltimore crime table that Proj5 reads as WORK.BALTCRIME
+4             (the original extract is not in the repo). Deterministic, 70 rows. */
+5          data baltcrime;
+6          length CrimeCode $ 3 Description $ 20 Weapon $ 10 District $ 10 Neighborhood $ 20;
+7          format CrimeDate date9.;
+8          do i = 1 to 70;
+9            CrimeDate = mdy(1 + mod(i*5, 12), 1 + mod(i*7, 27), 2014 + mod(i, 7));
+10           select (mod(i, 3));
+11             when (0) do; CrimeCode = '4E';  Description = 'COMMON ASSAULT'; end;
+12             when (1) do; CrimeCode = '4A';  Description = 'AGG. ASSAULT';    end;
+13             otherwise    do; CrimeCode = '9S';  Description = 'SHOOTING';        end;
+14           end;
+15           if mod(i, 2) = 0 then Weapon = 'FIREARM'; else Weapon = 'KNIFE';
+16           select (mod(i, 4));
+17             when (0) District = 'CENTRAL';
+18             when (1) District = 'EASTERN';
+19             when (2) District = 'WESTERN';
+20             otherwise District = 'NORTHERN';
+21           end;
+22           select (mod(i, 3));
+23             when (0) Neighborhood = 'Downtown';
+24             when (1) Neighborhood = 'Canton';
+25             otherwise Neighborhood = 'Hampden';
+26           end;
+27           output;
+28         end;
+29         drop i;
+30         run;
+NOTE: DATA WORK.BALTCRIME
+
+
+NOTE: The data set WORK.BALTCRIME has 70 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+31
+32         *SAS Project 5
+33         *Name: Rida Syed
+34         *Date: 03/12/2023;
+35
+36
+37         *Problem 1-
+38         Find the number of crimes using a Firearm for 2019;
+39
+40
+41         data baltcrimed;
+42         set baltcrime;
+43         Year= year(CrimeDate);
+44         run;
+NOTE: DATA WORK.BALTCRIMED
+
+
+NOTE: There were 70 observations read from the data set WORK.BALTCRIME.
+NOTE: The data set WORK.BALTCRIMED has 70 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+45         quit;
+46
+47         proc sql;
+48         create table crimeyears as
+49         select year
+50         from baltcrimed
+51         where weapon = "FIREARM";
+52         run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.CRIMEYEARS created.
+NOTE: PROC SQL statement used.
+53         quit;
+54
+55         proc sql;
+56         create table crimeyear2019 as
+57         select year
+58         from crimeyears
+59         where year = 2019;
+60         run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.CRIMEYEAR2019 created.
+NOTE: PROC SQL statement used.
+61         quit;
+62
+63
+64         proc sql;
+65         create table total as
+66         select year,
+67         count(year) as countyear
+68         from crimeyear2019
+69         group by year;
+70         run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.TOTAL created.
+NOTE: PROC SQL statement used.
+71         quit;
+72
+73         *the number of crimes using a firearm in 2019 were 5158.
+74
+75         **************************************************************
+76         *Problem 2:
+77         Find the number of crimes by district for 2019 and 2018 separately;
+78
+79
+80         *FOR 2018;
+81
+82         proc sql;
+83         create table crimedistrict2018 as
+84         select district
+85         from baltcrimed
+86         where year = 2018;
+87         run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.CRIMEDISTRICT2018 created.
+NOTE: PROC SQL statement used.
+88         quit;
+89
+90         proc sql;
+91         create table cdistrict2018 as
+92         select district,
+93         count(district) as numberofcrimesin2018
+94         from crimedistrict2018
+95         group by district;
+96         run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.CDISTRICT2018 created.
+NOTE: PROC SQL statement used.
+97         quit;
+98
+99         *in 2018
+100
+101         district   numberofcrimes
+102        1.central     5791
+103        2.eastern     4251
+104        3.northeas    7030
+105        4.northern    5126
+106        5.northwe     4536
+107        6.southeas    6972
+108        7.southern    5539
+109        8.southwes    5359
+110        9.unknown      22
+111        10.western     3842;
+112
+113
+114
+115
+116        **************
+117        FOR 2019;
+118
+119        proc sql;
+120        create table crimedistrict2019 as
+121        select district
+122        from baltcrimed
+123        where year = 2019;
+124        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.CRIMEDISTRICT2019 created.
+NOTE: PROC SQL statement used.
+125        quit;
+126
+127        proc sql;
+128        create table cdistrict2019 as
+129        select district,
+130        count(district) as numberofcrimesin2019
+131        from crimedistrict2019
+132        group by district;
+133        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.CDISTRICT2019 created.
+NOTE: PROC SQL statement used.
+134        quit;
+135
+136
+137        *in 2019
+138
+139         district   numberofcrimes
+140        1.central     5848
+141        2.eastern     4111
+142        3.northeas    6635
+143        4.northern    4649
+144        5.northwe     4696
+145        6.southeas    6391
+146        7.southern    4986
+147        8.southwes    5307
+148        9.unknown      78
+149        10.western     3633
+150
+151        *******************************************
+152        *Problem3:
+153        Find the number of Firearm crimes by Neighborhood by year
+154        (you may want to use year() function first to extract year from a date variable);
+155
+156
+157        proc sql;
+158        create table firearmyears as
+159        select neighborhood,year
+160        from baltcrimed
+161        where weapon = "FIREARM";
+162        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.FIREARMYEARS created.
+NOTE: PROC SQL statement used.
+163        quit;
+164
+165        *****************************
+166        *for year 2014 by neighborhood;
+167
+168        proc sql;
+169        create table n2014 as
+170        select neighborhood
+171        from firearmyears
+172        where year = 2014;
+173        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.N2014 created.
+NOTE: PROC SQL statement used.
+174        quit;
+175
+176        proc sql;
+177        create table neigh2014 as
+178        select neighborhood,
+179        count(neighborhood) as numberofcrimes
+180        from n2014
+181        group by neighborhood;
+182        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.NEIGH2014 created.
+NOTE: PROC SQL statement used.
+183        quit;
+184
+185        *****************************
+186        *for year 2015 by neighborhood;
+187
+188        proc sql;
+189        create table n2015 as
+190        select neighborhood
+191        from firearmyears
+192        where year = 2015;
+193        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.N2015 created.
+NOTE: PROC SQL statement used.
+194        quit;
+195
+196        proc sql;
+197        create table neigh2015 as
+198        select neighborhood,
+199        count(neighborhood) as numberofcrimes
+200        from n2015
+201        group by neighborhood;
+202        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.NEIGH2015 created.
+NOTE: PROC SQL statement used.
+203        quit;
+204
+205
+206
+207        *****************************
+208        *for year 2016 by neighborhood;
+209
+210        proc sql;
+211        create table n2016 as
+212        select neighborhood
+213        from firearmyears
+214        where year = 2016;
+215        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.N2016 created.
+NOTE: PROC SQL statement used.
+216        quit;
+217
+218        proc sql;
+219        create table neigh2016 as
+220        select neighborhood,
+221        count(neighborhood) as numberofcrimes
+222        from n2016
+223        group by neighborhood;
+224        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.NEIGH2016 created.
+NOTE: PROC SQL statement used.
+225        quit;
+226
+227        *****************************
+228        *for year 2017 by neighborhood;
+229
+230        proc sql;
+231        create table n2017 as
+232        select neighborhood
+233        from firearmyears
+234        where year = 2017;
+235        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.N2017 created.
+NOTE: PROC SQL statement used.
+236        quit;
+237
+238        proc sql;
+239        create table neigh2017 as
+240        select neighborhood,
+241        count(neighborhood) as numberofcrimes
+242        from n2017
+243        group by neighborhood;
+244        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.NEIGH2017 created.
+NOTE: PROC SQL statement used.
+245        quit;
+246
+247
+248
+249        *****************************
+250        *for year 2018 by neighborhood;
+251
+252        proc sql;
+253        create table n2018 as
+254        select neighborhood
+255        from firearmyears
+256        where year = 2018;
+257        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.N2018 created.
+NOTE: PROC SQL statement used.
+258        quit;
+259
+260        proc sql;
+261        create table neigh2018 as
+262        select neighborhood,
+263        count(neighborhood) as numberofcrimes
+264        from n2018
+265        group by neighborhood;
+266        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.NEIGH2018 created.
+NOTE: PROC SQL statement used.
+267        quit;
+268
+269        *****************************
+270        *for year 2019 by neighborhood;
+271
+272        proc sql;
+273        create table ne2019 as
+274        select neighborhood
+275        from firearmyears
+276        where year = 2019;
+277        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.NE2019 created.
+NOTE: PROC SQL statement used.
+278        quit;
+279
+280        proc sql;
+281        create table neighb2019 as
+282        select neighborhood,
+283        count(neighborhood) as numberofcrimes
+284        from ne2019
+285        group by neighborhood;
+286        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.NEIGHB2019 created.
+NOTE: PROC SQL statement used.
+287        quit;
+288
+289        *****************************
+290        *for year 2020 by neighborhood;
+291
+292        proc sql;
+293        create table n2020 as
+294        select neighborhood
+295        from firearmyears
+296        where year = 2020;
+297        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.N2020 created.
+NOTE: PROC SQL statement used.
+298        quit;
+299
+300        proc sql;
+301        create table neigh2020 as
+302        select neighborhood,
+303        count(neighborhood) as numberofcrimes
+304        from n2020
+305        group by neighborhood;
+306        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.NEIGH2020 created.
+NOTE: PROC SQL statement used.
+307        quit;
+308
+309        *!!!!!!!!!!!!!or a more efficient way to do this is;
+310
+311        proc sql;
+312        create table neighbyears as
+313        select year, neighborhood,
+314        count(neighborhood) as numberofcrimes
+315        from firearmyears
+316        group by year, neighborhood;
+317        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.NEIGHBYEARS created.
+NOTE: PROC SQL statement used.
+318        quit;
+319
+320
+321        ******************
+322        Problem 4.Find the number of Firearm crimes by year;
+323
+324        proc sql;
+325        create table cfirearm as
+326        select year, weapon
+327        from baltcrimed
+328        where weapon = "FIREARM";
+329        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.CFIREARM created.
+NOTE: PROC SQL statement used.
+330        quit;
+331
+332
+333        proc sql;
+334        create table firearmcrimes as
+335        select year,weapon,
+336        count(year) as numberofcrimes
+337        from cfirearm
+338        group by year,weapon;
+339        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.FIREARMCRIMES created.
+NOTE: PROC SQL statement used.
+340        quit;
+341
+342        *RESULTS:
+343
+344         YEAR  WEAPON  numberofcrimes
+345        1.2014 FIREARM   3100
+346        2.2015 FIREARM   4515
+347        3.2016 FIREARM   4827
+348        4.2017 FIREARM   5619
+349        5.2018 FIREARM   5386
+350        6.2019 FIREARM   5158
+351        7.2020 FIREARM   2575
+352
+353
+354
+355        ******************************************
+356
+357        *Problem 5. Use CrimeCode to find the number of Aggravated Assaults by month;
+358
+359        data baltcrimem;
+360        set baltcrime;
+361        Month= month(CrimeDate);
+362        run;
+NOTE: DATA WORK.BALTCRIMEM
+
+
+NOTE: There were 70 observations read from the data set WORK.BALTCRIME.
+NOTE: The data set WORK.BALTCRIMEM has 70 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+363        quit;
+364
+365
+366        proc sql;
+367        create table assault as
+368        select CrimeCode, Month
+369        from baltcrimem
+370        where Description = "AGG. ASSAULT";
+371        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.ASSAULT created.
+NOTE: PROC SQL statement used.
+372        quit;
+373
+374        proc sql;
+375        create table assaultcrimes as
+376        select crimecode, month,
+377        count(month) as numberofaggravatedassaults
+378        from assault
+379        group by crimecode, month;
+380        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.ASSAULTCRIMES created.
+NOTE: PROC SQL statement used.
+381        quit;
+382
+383
+384        ********************************
+385
+386
+387        Problem 6. Use CrimeCode to find the number of Common Assaults by year;
+388
+389
+390        proc sql;
+391        create table cassault as
+392        select CrimeCode, Year
+393        from baltcrimed
+394        where Description = "COMMON ASSAULT";
+395        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.CASSAULT created.
+NOTE: PROC SQL statement used.
+396        quit;
+397
+398
+399        proc sql;
+400        create table assaultyear as
+401        select crimecode,year,
+402        count(year) as numberofcommonassaults
+403        from cassault
+404        group by crimecode, year;
+405        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.ASSAULTYEAR created.
+NOTE: PROC SQL statement used.
+406        quit;
+407
+408        *RESULT:
+409
+410         CrimeCode  YEAR   numberofcommonassaults
+411        1.4E        2014    7643
+412        2.4E        2015    6993
+413        3.4E        2016    7499
+414        4.4E        2017    8751
+415        5.4E        2018    8373
+416        6.4E        2019    8315
+417        7.4E        2020    4360
+418
+419        ********************************
+420
+421        *Problem 7.Create a dataset that has year, number of Aggravated Assaults and number of Common Assaults;
+422
+423
+424        proc sql;
+425        create table aggassault as
+426        select Year
+427        from baltcrimed
+428        where Description = "AGG. ASSAULT";
+429        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.AGGASSAULT created.
+NOTE: PROC SQL statement used.
+430        quit;
+431
+432
+433
+434        proc sql;
+435        create table comassault as
+436        select Year
+437        from baltcrimed
+438        where Description = "COMMON ASSAULT";
+439        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.COMASSAULT created.
+NOTE: PROC SQL statement used.
+440        quit;
+441
+442
+443
+444
+445        proc sql;
+446        create table aggassaultyear as
+447        select year,
+448        count(year) as numberofaggravatedassaults
+449        from aggassault
+450        group by year;
+451
+452        create table comassaultyear as
+453        select year,
+454        count(year) as numberofcommonassaults
+455        from comassault
+456        group by year;
+457
+458        *the above aggregates both information for aggravated and common assaults;
+459
+460        *now we will join the two tables;
+461
+462        create table allassaults AS
+463        select a.year,  /*now we are aliasing*/
+464        a.numberofaggravatedassaults as numberofaggravatedassaults,
+465        b.numberofcommonassaults as numberofcommonassaults
+466        from aggassaultyear  AS a,
+467        comassaultyear AS b
+468        where a.year=b.year; /*this ends the task*/
+469        run;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.AGGASSAULTYEAR created.
+NOTE: Table WORK.COMASSAULTYEAR created.
+NOTE: Table WORK.ALLASSAULTS created.
+NOTE: PROC SQL statement used.
+470        quit;
+471
+472
+473
+474        *Result:
+475
+476         YEAR  numberofaggravatedassaults    numberofcommonassaults
+477        1.2014      4265                        7463
+478        2.2015      4763                        6993
+479        3.2016      5149                        7499
+480        4.2017      5844                        8751
+481        5.2018      5610                        8373
+482        6.2019      5695                        8315
+483        7.2020      2997                        4360

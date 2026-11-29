@@ -1,0 +1,105 @@
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     1
+
+                                 Obs    x1      x2        x3       x4       x5      y
+
+                                   1    30    66.125    46.75    23.25    40.00    134
+                                   2    31    65.875    42.00    21.25    36.75    135
+                                   3    26    62.500    45.50    16.75    29.50    124
+                                   4    34    62.625    42.50    15.50    38.75    130
+                                   5    27    65.250    41.00    18.25    39.00    151
+                                   6    21    74.000    43.75    17.75    37.00    280
+                                   7    24    71.750    43.50    16.50    28.00    175
+                                   8    32    60.000    43.25    16.25    32.50    120
+                                   9    40    69.500    44.75    20.00    39.75    190
+                                  10    38    70.250    37.50    17.00    32.75    195
+
+
+                                                   The Jenner System               11:53 Sunday, November 29, 2026     2
+
+             Plot of y*x2.  Legend: A = 1 obs, B = 2 obs, etc.             
+
+300 +                                                                      
+    |                                                                      
+    |                                                                A     
+    |                                                                      
+    |                                                                      
+250 +                                                                      
+    |                                                                      
+    |                                                                      
+    |                                                                      
+    |                                                                      
+200 +                                               A                      
+    |                                            A                         
+    |                                                      A               
+    |                                                                      
+    |                                                                      
+150 +                        A                                             
+    |                           A                                          
+    |            A               A                                         
+    |A           A                                                         
+    |                                                                      
+100 +                                                                      
+    ++----------------------+----------------------+----------------------+
+     60                     65                     70                     75
+                                        x2
+
+
+
+                                       Weight(y) vs Height (x2) for Measurements                                       3
+                                                                                   11:53 Sunday, November 29, 2026
+
+PROC GPLOT Output
+Data: WORK.MEASUREMENTS
+
+Variables: x1, x2, x3, x4, x5, y
+
+        x1          x2          x3          x4          x5           y
+----------  ----------  ----------  ----------  ----------  ----------
+        30      66.125       46.75       23.25          40         134
+        31      65.875          42       21.25       36.75         135
+        26        62.5        45.5       16.75        29.5         124
+        34      62.625        42.5        15.5       38.75         130
+        27       65.25          41       18.25          39         151
+        21          74       43.75       17.75          37         280
+        24       71.75        43.5        16.5          28         175
+        32          60       43.25       16.25        32.5         120
+        40        69.5       44.75          20       39.75         190
+        38       70.25        37.5          17       32.75         195
+
+x1: N=10, Min=21, Max=40, Mean=30.3000, Sum=303
+x2: N=10, Min=60, Max=74, Mean=66.7875, Sum=667.875
+x3: N=10, Min=37.5, Max=46.75, Mean=43.0500, Sum=430.5
+x4: N=10, Min=15.5, Max=23.25, Mean=18.2500, Sum=182.5
+x5: N=10, Min=28, Max=40, Mean=35.4000, Sum=354
+y: N=10, Min=120, Max=280, Mean=163.4000, Sum=1634
+
+                                       Weight(y) vs Height (x2) for Measurements                                       4
+                                                                                   11:53 Sunday, November 29, 2026
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                 Dependent Variable: y                                                  
+
+                                         Number of Observations Read        10
+                                         Number of Observations Used        10
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   1       16826      16826     26.99    0.0008
+                          Error                   8  4986.45205  623.30651                    
+                          Corrected Total         9       21812                               
+
+                               Root MSE            24.96611    R-Square            0.7714
+                               Dependent Mean     163.40000    Adj R-Sq            0.7428
+                               Coeff Var           15.27914
+
+                                                  Parameter Estimates                        
+
+                          Variable         DF    Estimate  Standard Error   t Value  Pr > |t|
+                          ---------  --------  ----------  --------------  --------  --------
+                          Intercept         1  -479.81619       124.05074     -3.87    0.0048
+                          x2                1     9.63079         1.85363      5.20    0.0008
+

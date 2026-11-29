@@ -1,0 +1,213 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          *SAS Project 2
+4          *Name: Rida Syed
+5          *Date: 02/14/2023;
+6
+7          *Problem 1;
+8
+9          data glucose;
+10         input ID $ Sex $ Age TRT $ Glucose1 Glucose2 Glucose3;
+11         datalines;
+36         ;
+37         run;
+NOTE: DATA WORK.GLUCOSE
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: The data set WORK.GLUCOSE has 24 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+38         proc print data= glucose;
+39         run;
+NOTE: PROC PRINT data=WORK.GLUCOSE
+
+NOTE: PROC PRINT completed: 24 observations printed, 7 variables
+40         quit;
+41
+42         *Problem 1=
+43         Use PROC TTEST to determine if the treatment causes statistically
+44         different mean responses for blood glucose;
+45
+46         *Conducting two sample t-tests;
+47
+48         *For Glucose1-->
+49         *H0:mu1= mu2
+50          Ha:mu1=/=mu2  (this says mu1 is not equal to mu2)
+51
+52         Where alpha=0.035;
+53
+54
+55         proc ttest data= glucose;
+56         class TRT;
+57         var Glucose1;
+58         run;
+NOTE: PROC TTEST data=WORK.GLUCOSE
+
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+59         quit;
+60
+61         *T= 0.43, p-value(pooled)= 0.6717
+62         *(Side note= since our folded F=0.6426 which is > alpha, we can conclude that our
+63         variances are equal and we can use the pooled tvalue)
+64
+65         Our p-value is greater than alpha=0.035. Therefore, our decision is to fail to reject H0.
+66
+67         Hence, there is inufficient evidence to conclude the mean of with treatment for glucose1 readings
+68         is diffferent from the mean of without treatment for glucose1 readings ;
+69
+70
+71         *For Glucose2-->
+72         *H0:mu1= mu2
+73          Ha:mu1=/=mu2  (this says mu1 is not equal to mu2)
+74
+75         Where alpha=0.035;
+76
+77
+78         proc ttest data= glucose;
+79         class TRT;
+80         var Glucose2;
+81         run;
+NOTE: PROC TTEST data=WORK.GLUCOSE
+
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel1.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot1.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+82         quit;
+83
+84         *T= 7.06, p-value(pooled)= <0.0001
+85         *(Side note= since our folded F=0.6868 which is > alpha, we can conclude that our
+86         variances are equal and we can use the pooled tvalue)
+87
+88         Our p-value is less than alpha= 0.035. Therefore, our decision is to reject H0.
+89
+90         Hence, there is sufficient evidence to conclude the mean of with treatment for glucose2 readings
+91         is diffferent from the mean of without treatment for glucose2 readings;
+92
+93
+94         *For Glucose3-->
+95         *H0:mu1= mu2
+96          Ha:mu1=/=mu2  (this says mu1 is not equal to mu2)
+97
+98         Where alpha=0.035;
+99
+100
+101        proc ttest data= glucose;
+102        class TRT;
+103        var Glucose3;
+104        run;
+NOTE: PROC TTEST data=WORK.GLUCOSE
+
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel2.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot2.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+105        quit;
+106
+107        *T= 9.36, p-value(pooled)= <0.0001
+108        *(Side note= since our folded F=0.8350 which is > alpha, we can conclude that our
+109        variances are equal and we can use the pooled tvalue)
+110
+111        Our p-value is less than alpha= 0.035. Therefore, our decision is to reject H0.
+112
+113        Hence, there is sufficient evidence to conclude the mean of with treatment for glucose3 reading
+114        is diffferent from the mean of without treatment for glucose3 reading;
+115
+116
+117        *Problem 2:
+118        Use PROC TTEST to determine if gender influences the mean response
+119        for each glucose measurement;
+120
+121        *For Glucose1-->
+122        *H0:mu1= mu2
+123         Ha:mu1=/=mu2  (this says mu1 is not equal to mu2)
+124
+125        Where alpha=0.045;
+126
+127
+128        proc ttest data= glucose;
+129        class Sex;
+130        var Glucose1;
+131        run;
+NOTE: PROC TTEST data=WORK.GLUCOSE
+
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel3.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot3.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+132        quit;
+133
+134        *T= -0.75, p-value(pooled)= 0.4587
+135        *(Side note= since our folded F=0.4479 which is > alpha, we can conclude that our
+136        variances are equal and we can use the pooled tvalue)
+137
+138        Our p-value is greater than alpha=0.035. Therefore, our decision is to fail to reject H0.
+139
+140        Hence, there is inufficient evidence to conclude that the mean for male's glucose1 reading is diffferent
+141        from the mean for female's glucose1 reading;
+142
+143
+144        *For Glucose2-->
+145        *H0:mu1= mu2
+146         Ha:mu1=/=mu2  (this says mu1 is not equal to mu2)
+147
+148        Where alpha=0.045;
+149
+150
+151        proc ttest data= glucose;
+152        class sex;
+153        var Glucose2;
+154        run;
+NOTE: PROC TTEST data=WORK.GLUCOSE
+
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel4.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot4.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+155        quit;
+156
+157        *T= -0.25, p-value(pooled)= 0.8038
+158        *(Side note= since our folded F=0.7045 which is > alpha, we can conclude that our
+159        variances are equal and we can use the pooled tvalue)
+160
+161        Our p-value is greater than alpha= 0.035. Therefore, our decision is to failt to reject H0.
+162
+163        Hence, there is inufficient evidence to conclude that the mean for male's glucose2 reading is diffferent
+164        from the mean for female's glucose2 reading;
+165
+166
+167        *For Glucose3-->
+168        *H0:mu1= mu2
+169         Ha:mu1=/=mu2  (this says mu1 is not equal to mu2)
+170
+171        Where alpha=0.045;
+172
+173
+174        proc ttest data= glucose;
+175        class Sex;
+176        var Glucose3;
+177        run;
+NOTE: PROC TTEST data=WORK.GLUCOSE
+
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel5.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot5.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+178        quit;
+179
+180        *T= -0.31, p-value(pooled)= 0.7561
+181        *(Side note= since our folded F=0.3842 which is > alpha, we can conclude that our
+182        variances are equal and we can use the pooled tvalue)
+183
+184        Our p-value is greater than alpha= 0.045. Therefore, our decision is to fail to reject H0.
+185
+186        Hence, there is inufficient evidence to conclude mean for male's glucose3 reading is diffferent
+187        from the mean for female's glucose3 reading;
+188
+189

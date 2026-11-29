@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-11-29T11:53:52.654593Z",
+  "_captured_run_id": "r_93c95ea7c487446e80861010b2c8d17a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.GLUCOSE has 24 observations and 7 variables.",
+    "NOTE: PROC PRINT completed: 24 observations printed, 7 variables",
+    "NOTE: PROC TTEST statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,143 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data infarction1;
+4          input Vehicle CompoundX CompoundY ;
+5          datalines;
+16         ;
+17         run;
+NOTE: DATA WORK.INFARCTION1
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: The data set WORK.INFARCTION1 has 10 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+18
+19
+20         *2.2- Conduct an ANOVA test to determine if differences in the effects of infarction volume using the vehicle,
+21         Compound X and Compound Y.  Be sure to state your hypothesis, significance level, decision rule and
+22         conclusion in the comments. Note: In order to do the ANOVA, you will need to modify the data using techniques
+23         we have covered in class. Likewise, when making this modification, Vehicle is the Control, Compound X is Treatment A
+24         and Compound Y is Treatment B;
+25
+26         data infarction11;
+27         set infarction1; *we are pulling from the dataset we put in the sas.data library;
+28         Volume= Vehicle;
+29         Type= "Control";
+30         drop Vehicle CompoundX CompoundY;
+31         run;
+NOTE: DATA WORK.INFARCTION11
+
+
+NOTE: There were 10 observations read from the data set WORK.INFARCTION1.
+NOTE: The data set WORK.INFARCTION11 has 10 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+32         quit;
+33
+34
+35         data infarction12;
+36         set infarction1; *we are pulling from the dataset we put in the sas.data library;
+37         Volume= CompoundX;
+38         Type= "TrtA";
+39         drop Vehicle CompoundX CompoundY;
+40         run;
+NOTE: DATA WORK.INFARCTION12
+
+
+NOTE: There were 10 observations read from the data set WORK.INFARCTION1.
+NOTE: The data set WORK.INFARCTION12 has 10 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+41         quit;
+42
+43         data infarction13;
+44         set infarction1; *we are pulling from the dataset we put in the sas.data library;
+45         Volume= CompoundY;
+46         Type= "TrtB";
+47         drop Vehicle CompoundX CompoundY;
+48         run;
+NOTE: DATA WORK.INFARCTION13
+
+
+NOTE: There were 10 observations read from the data set WORK.INFARCTION1.
+NOTE: The data set WORK.INFARCTION13 has 10 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+49         quit;
+50
+51         data Infarctionall;
+52         set Infarction11 Infarction12 Infarction13;
+53         run;
+NOTE: DATA WORK.INFARCTIONALL
+
+
+NOTE: There were 10 observations read from the data set WORK.INFARCTION11.
+NOTE: There were 10 observations read from the data set WORK.INFARCTION12.
+NOTE: There were 10 observations read from the data set WORK.INFARCTION13.
+NOTE: The data set WORK.INFARCTIONALL has 30 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+54         quit;
+55
+56         *This creates a wide data set with the following column headers given in the question;
+57
+58
+59         *Hypothesis:
+60         H0: mu1=mu2=mu3=mu4
+61         HA: mui=/=muj for some i=/=j
+62         alpha= 0.01
+63         ANOVA FOR READING1;
+64
+65
+66         *Volume vs Treatment Type-;
+67
+68         proc glm data= infarctionall;
+69         class Type;*This gives the groupings;
+70         model Volume=Type;
+71         run;
+72         quit;
+NOTE: PROC GLM data=WORK.INFARCTIONALL
+
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+73
+74         *Analysis of results=
+75
+76         P value for F statistic is 0.0004 which is less than alpha, therefore the decision is to reject H0 and
+77         conclude that there are differences in infarction volume across the different treatment types;
+78
+79         *******************************************************************************************************
+80         3-Conduct a post hoc test to determine where the differences exist in the data using Tukey's HSD procedure;
+81
+82         proc glm data= infarctionall;
+83         class Type;
+84         model Volume=Type;
+85         LSMEANS Type/adjust = Tukey;
+86         run;
+87         quit;
+NOTE: PROC GLM data=WORK.INFARCTIONALL
+
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+88
+89
+90         *Notice the p-values in the matrix, and notice the numbering for the individual groups;
+91         *1= Control
+92         2=TRtA
+93         3= TRtB
+94
+95         Control and trtA are not different with a pvalue= 0.8261
+96         Control and trtB are  different with a pvalue=0.0027
+97         trtA and trtB are different with a pvalue=0.0006
+98
+NOTE: ODS plot written: ./ods_output/glm_boxplot.svg
+NOTE: ODS plot written: ./ods_output/glm_boxplot1.svg
+NOTE: ODS plot written: ./ods_output/glm_lsmeans_Type.svg
+NOTE: ODS plot written: ./ods_output/glm_lsmeans_diffplot_Type.svg

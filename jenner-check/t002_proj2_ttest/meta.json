@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_proj2_ttest",
+  "source_file": "Proj2_Rida_Syed.sas",
+  "source_blob_sha": "d6355d9874104c938c42ab911f9e70c2c4d1fb89",
+  "source_commit": "b451096fac5cb68693411e68e60c7a377a718c2f",
+  "notes": "Project 2, Problems 1-2: the twelve PROC TTEST runs (treatment and sex), lines 1-187 of the source, unmodified."
+}
